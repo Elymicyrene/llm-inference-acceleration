@@ -1,0 +1,10 @@
+{
+  "method": "Dense",
+  "wikitext_ppl": 1337.5427319335938,
+  "pg19_ppl": 51.77406692504883,
+  "TTFT": 1.6225204467773438,
+  "TPOT": 0.013603336957036232,
+  "generation_time_s": 3.2435786724090576,
+  "throughput_tokens_per_s": 61.66028951332844,
+  "peak_memory_MB": null
+}
